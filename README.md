@@ -69,6 +69,7 @@
 
 ## 在线工具
 
+- [GPT充值选Pro档位对照速查](https://huggingface.co/spaces/gpt20x/chatgpt-pro-200) — 对照 Pro 200 能否新开、用量是否涨价，以及极速范围
 - [ChatGPT Plus充值走Google Play判断速查](https://huggingface.co/spaces/gpt20x/chatgpt-plus-google-play) — 三道题判断该查商店订阅、登录原账号，还是先取消再换平台
 - [chatgpt充值国家地区与账单地址对照](https://huggingface.co/spaces/gpt20x/chatgpt-zhangdan-dizhi) — 三步判断国家选项、账单地址和结账币种对不上时该先看什么
 - [chatgpt订阅用量分层判断](https://huggingface.co/spaces/gpt20x/chatgpt-dingyue-yongliang) — 三步判断卡在五小时窗口还是每周额度，再决定等待、重置或查看 Credits
