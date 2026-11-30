@@ -8,6 +8,7 @@
 
 ## 🆕 最近更新
 
+- 2026-11-30 · [GPT充值选Pro档位前先看：200能否新开、用量有何变化](chatgpt-pro-200-xinkai-2026.md)
 - 2026-11-28 · [ChatGPT Plus充值走Google Play会重复扣费吗？怎么查、怎么取消](chatgpt-plus-chongzhi-google-play-2026.md)
 - 2026-11-26 · [chatgpt充值提示请选择你的国家地区？账单地址怎么填](chatgpt-chongzhi-zhangdan-dizhi-2026.md)
 - 2026-11-25 · [chatgpt订阅用量在哪看？设置页对照窗口和重置](chatgpt-dingyue-yongliang-chakan-2026.md)
@@ -30,6 +31,7 @@
 ### 📦 按套餐
 - [ChatGPT Plus 年付值不值：官方有没有年付、平台年付怎么算、退款升级续费风险 + 适合谁](chatgpt-plus-nianfu-2026.md)
 - [ChatGPT Go 充值前必读：Go 是什么、多少钱、够不够用、和 Plus 差在哪 + 国内开通](chatgpt-go-chongzhi-kaitong-2026.md)
+- [GPT充值选Pro档位前先看：200能否新开、用量有何变化](chatgpt-pro-200-xinkai-2026.md)
 - [ChatGPT Pro 充值前必读：Pro 100/200/500 额度怎么算、Ultrafast 与 Credits 规则 + 国内开通](chatgpt-pro-chongzhi-edu-guize-2026.md)
 - [ChatGPT 会员怎么选：Go / Plus / Pro 对照 + 国内开通路径](chatgpt-huiyuan-zenme-xuan-2026.md)
 - [ChatGPT Plus 充值怎么选：谁适合月付、额度共享后怎么看、国内开通注意点](chatgpt-plus-chongzhi-yuefu-2026.md)
