@@ -8,6 +8,7 @@
 
 ## 🆕 最近更新
 
+- 2026-12-02 · [ChatGPT充值能在官方直接买礼品卡吗？谁能买、怎么兑、余额能付什么](chatgpt-chongzhi-lipinka-zhijie-2026.md)
 - 2026-11-30 · [GPT充值选Pro档位前先看：200能否新开、用量有何变化](chatgpt-pro-200-xinkai-2026.md)
 - 2026-11-28 · [ChatGPT Plus充值走Google Play会重复扣费吗？怎么查、怎么取消](chatgpt-plus-chongzhi-google-play-2026.md)
 - 2026-11-26 · [chatgpt充值提示请选择你的国家地区？账单地址怎么填](chatgpt-chongzhi-zhangdan-dizhi-2026.md)
@@ -41,6 +42,7 @@
 - [Codex 代充前必读：Codex 要不要单独买、各套餐用量怎么估、额度用完怎么办 + 国内开通](codex-daichong-yongliang-kaitong-2026.md)
 
 ### 💰 按支付方式
+- [ChatGPT充值能在官方直接买礼品卡吗？谁能买、怎么兑、余额能付什么](chatgpt-chongzhi-lipinka-zhijie-2026.md)
 - [ChatGPT礼品卡怎么用？官方礼品卡、苹果礼品卡、赠送额度三种卡一次分清](chatgpt-lipinka-2026.md)
 - [ChatGPT充值能用Wallet吗？ChatGPT Wallet、订阅付款、余额、Credits 一文分清](chatgpt-chongzhi-wallet-qianbao-2026.md)
 - [ChatGPT 代充用支付宝 / 微信怎么付：官方为什么不收、付款 5 步、付款后没到账与退款怎么办](chatgpt-daichong-zhifubao-weixin-2026.md)
@@ -68,7 +70,7 @@
 - [ChatGPT 提示 Your card was declined 怎么办？](card-declined-fix.md)
 
 ## 在线工具
-
+- [ChatGPT充值官方礼品卡判断速查](https://huggingface.co/spaces/gpt20x/chatgpt-lipinka-zhijie) — 判断谁能买、谁能兑，以及这次账单能不能用官方礼品卡余额支付
 - [GPT充值选Pro档位对照速查](https://huggingface.co/spaces/gpt20x/chatgpt-pro-200) — 对照 Pro 200 能否新开、用量是否涨价，以及极速范围
 - [ChatGPT Plus充值走Google Play判断速查](https://huggingface.co/spaces/gpt20x/chatgpt-plus-google-play) — 三道题判断该查商店订阅、登录原账号，还是先取消再换平台
 - [chatgpt充值国家地区与账单地址对照](https://huggingface.co/spaces/gpt20x/chatgpt-zhangdan-dizhi) — 三步判断国家选项、账单地址和结账币种对不上时该先看什么
