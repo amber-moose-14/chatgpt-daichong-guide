@@ -8,6 +8,7 @@
 
 ## 🆕 最近更新
 
+- 2026-12-18 · [ChatGPT Plus充值后怎么开dot专属邮箱？@dotmail地址设置、外发与隐私避坑](chatgpt-plus-dot-youxiang-2026.md)
 - 2026-12-02 · [ChatGPT充值能在官方直接买礼品卡吗？谁能买、怎么兑、余额能付什么](chatgpt-chongzhi-lipinka-zhijie-2026.md)
 - 2026-11-30 · [GPT充值选Pro档位前先看：200能否新开、用量有何变化](chatgpt-pro-200-xinkai-2026.md)
 - 2026-11-28 · [ChatGPT Plus充值走Google Play会重复扣费吗？怎么查、怎么取消](chatgpt-plus-chongzhi-google-play-2026.md)
@@ -51,6 +52,7 @@
 - [ChatGPT订阅使用政策11月20日起更新，普通用户要改什么](chatgpt-dingyue-shiyong-zhengce-2026.md)
 
 ### 🧩 使用功能
+- [ChatGPT Plus充值后怎么开dot专属邮箱？@dotmail地址设置、外发与隐私避坑](chatgpt-plus-dot-youxiang-2026.md)
 - [chatgpt会员聊天页已开始推送GPT-6.2](chatgpt-huiyuan-gpt6-2-liaotian-2026.md)
 - [chatgpt会员能用Space吗？11月20日起向满18岁Plus用户推送](chatgpt-huiyuan-space-2026.md)
 
@@ -70,6 +72,7 @@
 - [ChatGPT 提示 Your card was declined 怎么办？](card-declined-fix.md)
 
 ## 在线工具
+- [ChatGPT Plus充值与dot专属邮箱资格速查](https://huggingface.co/spaces/gpt20x/chatgpt-plus-dot-email) — 30秒核对套餐权限、抄送隐私边界与 @dotmail.com Handle 命名格式
 - [ChatGPT充值官方礼品卡判断速查](https://huggingface.co/spaces/gpt20x/chatgpt-lipinka-zhijie) — 判断谁能买、谁能兑，以及这次账单能不能用官方礼品卡余额支付
 - [GPT充值选Pro档位对照速查](https://huggingface.co/spaces/gpt20x/chatgpt-pro-200) — 对照 Pro 200 能否新开、用量是否涨价，以及极速范围
 - [ChatGPT Plus充值走Google Play判断速查](https://huggingface.co/spaces/gpt20x/chatgpt-plus-google-play) — 三道题判断该查商店订阅、登录原账号，还是先取消再换平台
