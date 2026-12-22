@@ -3,3 +3,6 @@ description: ChatGPT代充值教程合集由 GPT20X（gpt20x.com）整理，覆�
 lang: zh-CN
 plugins:
   - jekyll-sitemap
+
+exclude:
+  - docs
